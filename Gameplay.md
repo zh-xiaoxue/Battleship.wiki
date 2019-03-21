@@ -1,7 +1,6 @@
 # Starting
 
-Once the player has pressed start on the main menu they are taken to the game screen.
-
+Once the player has had a chance to look at the options and pressed start on the main menu they are taken to the game screen.
 
 # Gameplay
 
@@ -13,6 +12,13 @@ The first action to take when playing Battleship is to place your ships onto the
 * Rotate the ship using the **space bar**.
 Place all 5 ships and click confirm to begin.
 
+## Firing on the enemy
+The player and the computer will take turns shooting enemy squares trying to destroy the opposing ships. Every tile of a ship must be hit for it to be destroyed.
 
+On their turn the player will:
+* Select an enemy tile with **left click**.
+* Confirm your decison by pressing the FIRE! button with the mouse.
+* Hits and misses by the player and the computer will be recorded on the game screen.
+* If the player hits all tiles of an enemy ship, it will be revealed as destroyed.
 
-
+The game will continue in this way until all the ships on one side are destroyed, or the player surrenders. If the player can destroy the enemy fleet before their own is destroyed, they are the winner.
