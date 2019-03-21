@@ -1,4 +1,4 @@
-Two nations find themselves at war, each send their navies to control the sea.
+Two nations find themselves at war, and each are vying for control of the sea. 
 
 **Can you lead your fleet to victory?**
 
