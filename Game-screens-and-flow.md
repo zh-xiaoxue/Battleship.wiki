@@ -2,7 +2,7 @@
 ## Overview of operating the UI in between the game's different menu's and screens
 
 ***
--overview image of flow and game screens-
+![OverviewImage](https://imgur.com/2KZqLqW)
  
 The general idea of the gamescreens and flow outlay was by using basic buttons to navigate between these pages. certain buttons are only accessible from certain pages, and some screens can only be accessed by certain screens, i.e (Can not reach the in game menu overlay from the main screen.) Ideally this will create a smooth, organised feel to the user.
 
