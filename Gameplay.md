@@ -17,7 +17,7 @@ The player and the computer will take turns shooting enemy squares trying to des
 
 On their turn the player will:
 * Select an enemy tile with **left click**.
-* Confirm your decison by pressing the FIRE! button with the mouse.
+* Confirm your decison by pressing the **FIRE!** button with the mouse.
 * Hits and misses by the player and the computer will be recorded on the game screen.
 * If the player hits all tiles of an enemy ship, it will be revealed as destroyed.
 
