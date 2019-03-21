@@ -1,11 +1,12 @@
-# Welcome to the Battleship wiki!
+# Battleship
 
-## Designed by:
+**Welcome to the Battleship Wiki!**
 
-Adam Williams
+**Designed by:**
 
-Timothy Denson
+* Adam Williams
+* Timothy Denson
+* Con Kastanaras
+* Lisa Nguyen
 
-Con Kastanaras
 
-Lisa Nguyen
