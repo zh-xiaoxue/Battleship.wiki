@@ -23,7 +23,7 @@ In this screen, the user will be able to see who contributed and designed the ga
 
 **Difficulty**
 
-Once a user clicks "Start" on the Main Menu, they will be brought to the Difficulty screen of the game, where they are able to choose the difficulty level of the AI. The two difficulty options for the AI are "Easy" and "Hard". Clicking on "Easy" will allow the player to play against an easier AI whereas the "Hard" option will make the AI more difficult. The user can return back to the Main Menu by clicking on the "Back" button.
+Once a user clicks "Start" on the Main Menu, they will be brought to the Difficulty screen of the game, where they are able to choose the difficulty level of the AI. The two difficulty options for the AI are "Easy" and "Hard". Clicking on "Easy" will allow the player to play against an easier AI, whereas the "Hard" option will make the AI more difficult. The user can return back to the Main Menu by clicking on the "Back" button.
 
 **In-Game:**
 
