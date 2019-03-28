@@ -1,0 +1,1 @@
+This is a list of all functional issues that are found within the Battleship code.
