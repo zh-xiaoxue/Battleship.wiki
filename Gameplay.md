@@ -21,4 +21,5 @@ On their turn the player will:
 * Hits and misses by the player and the computer will be recorded on the game screen.
 * If the player hits all tiles of an enemy ship, it will be revealed as destroyed.
 
+## Ending the game
 The game will continue in this way until all the ships on one side are destroyed, or the player surrenders. If the player can destroy the enemy fleet before their own is destroyed, they are the winner.
