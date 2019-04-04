@@ -1,4 +1,4 @@
-## Copy of standard document:
+### Copy of standard document:
 
 C# Coding Conventions
 Primary goal when selecting a coding standard is to keep it simple. We do not want to use a new coding standard that has many unfamiliar idiosyncrasies. With a that in mind I recommend to follow Microsoft’s .NET guidelines.
