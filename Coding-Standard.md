@@ -18,7 +18,7 @@ I recommend just looking over the references above for our work.
 
 ***
 
-Alternatives disregaurded:
+Alternatives disregarded:
 * http://www.icsharpcode.net/TechNotes/SharpDevelopCodingStyle03.pdf
 * https://csharpcodingguidelines.com/
 * https://submain.com/products/guidelines.aspx
