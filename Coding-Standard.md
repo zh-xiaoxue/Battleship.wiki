@@ -16,3 +16,9 @@ Summaries for reference:
 I recommend just looking over the references above for our work.
 ![Image1](http://i.imgur.com/mC6QUGM.png)
 
+***
+
+Alternatives disregaurded:
+* http://www.icsharpcode.net/TechNotes/SharpDevelopCodingStyle03.pdf
+* https://csharpcodingguidelines.com/
+* https://submain.com/products/guidelines.aspx
