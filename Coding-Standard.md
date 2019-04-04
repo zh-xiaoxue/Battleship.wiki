@@ -14,5 +14,5 @@ Summaries for reference:
 •	Conventions from ‘do factory’, almost completely match Microsoft’s but is visualised quite nicely and succinctly: https://www.dofactory.com/reference/csharp-coding-standards
 
 I recommend just looking over the references above for our work.
-http://i.imgur.com/mC6QUGM.png
+![Image1](http://i.imgur.com/mC6QUGM.png)
 
