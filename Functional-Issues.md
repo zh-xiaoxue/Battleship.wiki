@@ -3,7 +3,7 @@
 This is a list of all functional issues that are found within the Battleship code.
 
 * Ships aren’t placed where mouse is clicked
-* Directional buttons don’t function (up button is not functional) (Rotation buttons (?)
+* Ship rotational buttons
 * Quitting the game does not display the ending credits
 * High scores are not saved when the game is closed and reloaded
 * A ship will try to be placed when trying to click on Play
