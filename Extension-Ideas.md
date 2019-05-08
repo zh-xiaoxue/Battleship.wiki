@@ -8,3 +8,4 @@ The following are a list of ideas/features that could be added in the future:
 * Radar revealing a portion of the board.
 * Aerial scouting that reveals the board in a straight line.
 * Seeing enemy ship location marked as X when destroyed
+* Changing tiles when ship is fully destroyed
