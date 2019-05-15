@@ -1,7 +1,9 @@
-Finding an appropriate tool to convert the VB code into C# format was quite a challenging task as there were countless code converters readily available on the internet as well as to download but, not any guaranteed the consistency and the integrity of the converted code. Therefore I had to look deeper into this. 
-I converted some code from the VB code base using an online converter tool called “Telerik” which had been recommended by plenty of coders just to check how well it does the task. Even though it was capable of converting the code this process had to be done manually and to each file in the project and it did not encapsulate the code into a single namespace (had to be done manually as well) resulting in around 300 errors when compiled. 
-Therefore I searched further and found a plugin tool for Visual Studio (in the Visual Studio Market Place). the link to the converter : https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.CodeConverter
-Using this files can be converted from within Visual Studio either file by file or the entire project as once and this converter did encapsulate all the related classes within one namespace which saved a lot of time and effort. 
+Finding an appropriate tool for converting the VB code into C# was a challenge since there were a lot of code converters available on the internet for download however none of which guaranteed the consistency and integrity of the converted code.
 
-Coding standards are a diverse topic in the programming domain therefore I had to specific about what the most suitable coding standard would be for our project. Therefore I read through some online articles and also read through the Google coding standards which are adopted by many Java programmers and also read through some of the C# standards. 
+Having researched online, I have tried converting the code from VB code using an online too called "Telerik" which had been recommended by many coders just for the sake of checking how well it does its job. However, even though it was capable of converting the code, the process had to had being manually done for each and every file in the project and also did not encapsulate the code in a single namespace which also had to be done manually, and resulted in around 300 errors after compilation
+ Therefore I had to look deeper into this. 
+
+After further research, I have found a plugin tool for Visual Studio (in the Visual Studio Market Place). the link to the converter : https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.CodeConverter
+By using this, code can be converted from within Visual Studio either file by file or the entire project as once and this converter did encapsulate all the related classes within one namespace which saved a lot of time and effort. 
+
 
