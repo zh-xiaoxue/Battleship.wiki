@@ -8,7 +8,7 @@ https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/
 
 Looking through the documentation takes a lot of time that is likely not valuable for our small team, so there are some summaries to reference below.
 
-Summaries for reference:
+Summaries  for reference:
 •	C# Coding Conventions: https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
 
 •	Conventions from ‘do factory’, almost completely match Microsoft’s but is visualised quite nicely and succinctly: https://www.dofactory.com/reference/csharp-coding-standards
