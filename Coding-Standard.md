@@ -17,6 +17,8 @@ I recommend just looking over the references above for our work.
 ![Image1](http://i.imgur.com/mC6QUGM.png)
 
 ***
+Coding conventions suggested through research by Thilinda are provided in the link:  https://drive.google.com/file/d/11CiGtSsweiFOeX3-YsqUGj9dhhjm-5jE/view?usp=sharing
+***
 
 Alternatives disregarded:
 * http://www.icsharpcode.net/TechNotes/SharpDevelopCodingStyle03.pdf
